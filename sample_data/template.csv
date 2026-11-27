@@ -1,0 +1,4 @@
+student_id,course_id,prev_attempts,studied_credits,education_level,registered_days_before_start,total_clicks,active_days,clicks_last_14d,clicks_prev_14d,days_since_last_activity,assessments_due,assessments_submitted,avg_score,late_submissions,clicks_last_7d,first_activity_day,active_weeks,longest_gap_days,weekly_clicks_cv,clicks_forum,clicks_content,clicks_quiz,clicks_home,weighted_score,last_score,min_score,missed_weight_pct,avg_days_late
+A001,FFF,0,120,3,32,1484,73,60,50,4,2,2,86.4,0,21,-18,12,6,1.6,461,498,138,387,83.5,86.0,76.0,0.0,-10.0
+A002,FFF,0,180,3,115,2510,40,404,512,3,2,2,85.8,0,238,-18,11,12,0.6,347,1541,352,270,90.0,82.0,81.0,0.0,-3.5
+A003,FFF,0,120,2,25,785,34,0,11,15,2,2,88.8,0,0,-17,10,15,1.1,51,465,145,124,87.0,88.0,86.0,0.0,-3.5
