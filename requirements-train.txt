@@ -1,0 +1,5 @@
+-r requirements.txt
+matplotlib>=3.8
+tabulate>=0.9
+pytest>=8.0
+# Optional: lightgbm>=4.0   (then run: python scripts/train_model.py --lightgbm)
